@@ -1,0 +1,45 @@
+{
+  "name": "openclaw-plugin-101domain-mcp",
+  "version": "0.1.0",
+  "description": "OpenClaw tool plugin: reach the official 101domain MCP service with an API key held as a SecretRef.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kip-claw/openclaw-101domain-mcp.git"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "101domain",
+    "mcp",
+    "domains"
+  ],
+  "type": "module",
+  "scripts": {
+    "test": "vitest run --config ./vitest.config.js",
+    "plugin:validate": "openclaw plugins validate --entry ./src/index.js"
+  },
+  "files": [
+    "src",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "openclaw": ">=2026.9.2"
+  },
+  "dependencies": {
+    "typebox": "^1.1.38"
+  },
+  "devDependencies": {
+    "openclaw": "2026.9.2",
+    "vitest": "^3.2.0"
+  },
+  "openclaw": {
+    "extensions": [
+      "./src/index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.9.2"
+    }
+  }
+}
